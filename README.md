@@ -100,10 +100,8 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 3.	Type in the value of 10mm on both side. 
 4.	Press ENTER to accept the value
 
-Output:  
-
+Output: 
 <img width="1920" height="1080" alt="Screenshot (42)" src="https://github.com/user-attachments/assets/c13b0426-3f31-415f-9dee-2954b90807e3" />
-
 
 ## RESULT: 
 Thus, the 3D model is created from given isometric drawing.
