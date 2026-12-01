@@ -46,6 +46,8 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 3.	Type the Tab button and enter the values 40mm and 10mm for the width and height respectively
 4.	Click again to place the RECTANGLE.
 5.	Click Finish Sketch after completing.
+
+6.	
    <img width="1920" height="1080" alt="Screenshot (47)" src="https://github.com/user-attachments/assets/ddc55c0a-c8f2-42ef-b91e-e571469a8c8f" />
 
 
@@ -76,6 +78,8 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 4.	Type the Tab button and enter the values 40mm and 30mm, for the width and height respectively and Choose 3 Side
 5.	Click again to place the polygon.
 6.	Click Finish Sketch after completing.
+
+7.	
   <img width="1920" height="1080" alt="Screenshot (48)" src="https://github.com/user-attachments/assets/035ff10d-020f-4645-9166-16597bcbb093" />
 
 
@@ -100,10 +104,13 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 3.	Type in the value of 10mm on both side. 
 4.	Press ENTER to accept the value
 
-Output: 
+Output:
+
+
 <img width="1920" height="1080" alt="Screenshot (42)" src="https://github.com/user-attachments/assets/c13b0426-3f31-415f-9dee-2954b90807e3" />
 
-## RESULT: 
+## RESULT:
+
 Thus, the 3D model is created from given isometric drawing.
 
 
